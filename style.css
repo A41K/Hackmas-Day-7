@@ -1,0 +1,50 @@
+body{  
+    background-image: url("img/bg.jpg");  
+    color: azure;  
+}  
+  
+#header, #footer{  
+    text-align: center;  
+}
+
+#tree-container {
+    max-width: 50rem;
+    display: flex;
+    margin: auto;
+}
+
+#tree {
+    width: 60rem;
+    margin-top: 4rem;
+}
+
+#star {
+    position: relative;
+    margin: 0 -31.2rem;
+    font-size: 6rem;
+    cursor: pointer;
+    z-index: 5;
+}
+
+
+#decorations{
+  display: inline-block;
+}
+
+#ornament{
+  height: 1rem;
+  position: relative;
+  display: inline-block;
+  margin-top: 10rem;
+  margin-left: 10rem;
+  z-index: 10;
+}
+
+.ornament{
+  height: 1rem;
+  position: relative;
+  display: inline-block;
+  margin-top: 10rem;
+  margin-left: 10rem;
+  z-index: 10;
+}
